@@ -1,0 +1,66 @@
+Privacy Policy for "Little Dragon's Adventure"
+
+Effective Date: December 3, 2026
+
+Our Commitment to Your Privacy
+
+At "Little Dragon's Adventure", we respect your privacy and are committed to
+transparency. This Privacy Policy explains how information is handled when you
+play our game. While we (the developer) do not operate our own servers to
+collect, store, or sell your personal data, the game integrates trusted
+third-party services—specifically Apple Game Center and Google AdMob—which may
+process certain data to provide leaderboards and advertisements.
+
+1. Data Collected by Us (The Developer)
+
+"Little Dragon's Adventure" is designed to store your game progress, settings,
+and unlocked levels locally on your device. We do not collect or store personal
+identifiers (such as your name, email address, or phone number) on our own
+servers.
+
+2. Third-Party Services
+
+To support leaderboard features and keep the game free to play, we use the
+following third-party services. Their data collection and usage practices are
+governed by their respective privacy policies:
+
+* Apple Game Center: Used to provide optional online leaderboards. If you
+  choose to sign in to Game Center, Apple processes your Game Center alias,
+  player ID, and leaderboard scores in accordance with Apple's Privacy Policy
+  (https://www.apple.com/legal/privacy/).
+
+* Google AdMob: Used to display advertisements (such as rewarded ads) within
+  the game. Google AdMob and its advertising partners may collect and process
+  device identifiers (such as IDFA or IDFV), IP address, general location data
+  (derived from IP), and ad interaction/diagnostic data to serve, personalize,
+  and measure ads. You can learn more about how Google uses data from apps
+  that use its services at Google's Privacy & Terms
+  (https://policies.google.com/technologies/partner-sites).
+
+3. Your Privacy Choices & Opt-Out
+
+* App Tracking Transparency (iOS): On iOS devices, you can control whether the
+  app is permitted to track your activity across other companies' apps and
+  websites for personalized advertising via the system prompt or in your
+  device's Settings > Privacy & Security > Tracking. If you decline tracking,
+  AdMob will only serve non-personalized (contextual) ads.
+
+* Game Center: You can sign out of Game Center at any time in your device's
+  Settings > Game Center and continue playing the game offline.
+
+4. Children's Privacy
+
+"Little Dragon's Adventure" does not knowingly collect personal information
+directly from children. Where applicable, third-party advertising SDKs are
+configured in compliance with child-directed treatment and applicable privacy
+laws such as COPPA and GDPR.
+
+5. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. Any changes will be posted
+on this page with an updated Effective Date.
+
+6. Contact Us
+
+If you have any questions about this Privacy Policy, please contact us at:
+support@techo.dev
